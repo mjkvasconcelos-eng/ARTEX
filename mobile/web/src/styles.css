@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+:root{font-family:Inter,system-ui,sans-serif;color:#e8edf8;background:#080d18;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;background:radial-gradient(ellipse at 50% -20%,#172b4c 0%,#080d18 55%)}
+button,input{font:inherit}
+.shell{max-width:900px;min-height:100vh;margin:auto;padding:22px 18px 30px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:8px 0 35px}
+.brand{display:flex;align-items:center;gap:11px}
+.brandmark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #2c8cff;border-radius:13px;color:#7fc2ff;font-size:25px;font-weight:800;box-shadow:0 0 25px #1265c533}
+.brand b{display:block;letter-spacing:2px;font-size:16px}
+.brand small,.eyebrow{display:block;color:#8293ae;font-size:9px;letter-spacing:2px;margin-top:4px}
+.pill{font-size:9px;letter-spacing:1px;color:#a9bad3;border:1px solid #263750;padding:8px 10px;border-radius:30px}
+.dot{display:inline-block;width:6px;height:6px;background:#f5ad4e;border-radius:50%;margin-right:5px}
+.panel{background:linear-gradient(145deg,#111d30,#0d1625);border:1px solid #22334c;border-radius:19px;box-shadow:0 18px 50px #0003}
+.login{max-width:440px;margin:35px auto;padding:30px}
+.heroicon{width:58px;height:58px;display:grid;place-items:center;border-radius:17px;background:#12345a;color:#69b7ff}
+.login h1,.welcome h1{font-size:27px;margin:22px 0 8px}
+.login p,.welcome p{color:#8fa0b9;font-size:13px;line-height:1.6}
+.login form{display:grid;gap:16px;margin-top:24px}
+.login label{display:grid;gap:8px;color:#aebbd0;font-size:12px}
+.login input{width:100%;background:#09111e;border:1px solid #2a3b54;color:white;padding:13px;border-radius:10px;outline:none}
+.login input:focus{border-color:#398fe8}
+.login button,.secondary{display:flex;justify-content:center;align-items:center;gap:8px;background:linear-gradient(90deg,#176bd1,#278fe9);border:0;color:white;padding:14px;border-radius:10px;font-weight:700;cursor:pointer}
+.login button:disabled{opacity:.6}
+.hint{display:flex;align-items:center;gap:7px;font-size:10px!important}
+.status{padding:10px;background:#0a1423;border-radius:9px;color:#9bb1cc;font-size:11px}
+.welcome{display:flex;justify-content:space-between;align-items:center;margin:20px 0 25px}
+.welcome h1{margin:8px 0}
+.secondary{background:#182941;border:1px solid #2c4564;padding:10px 14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.cards .panel{padding:20px;display:grid;gap:13px;color:#6eb7ff}
+.cards b{color:#e8edf8;font-size:14px}
+.cards small{color:#8495ae;font-size:11px}
+.server{margin-top:15px;padding:18px;display:flex;align-items:center;justify-content:space-between}
+.server>div{display:flex;align-items:center;gap:12px;color:#73baff}
+.server b,.server small{display:block}
+.server b{color:#e8edf8;font-size:12px}
+.server small{color:#8395af;font-size:10px;margin-top:5px}
+.connected{font-size:10px;color:#70d6a1}
+.notice{display:flex;gap:12px;margin-top:15px;padding:17px;border:1px solid #294c56;background:#10252a;border-radius:14px;color:#6ed7ae}
+.notice b{color:#c8f5e1;font-size:12px}
+.notice p{font-size:11px;line-height:1.5;color:#9ab8b3;margin-bottom:0}
+footer{display:flex;justify-content:center;align-items:center;gap:7px;color:#52637c;font-size:10px;margin-top:45px}
+@media(max-width:560px){.shell{padding:16px}.top{padding-bottom:22px}.login{margin:25px auto;padding:23px}.cards{grid-template-columns:1fr}.cards .panel{grid-template-columns:auto 1fr;align-items:center}.cards small{grid-column:2}.welcome h1{font-size:22px}.server{align-items:flex-start;gap:10px;flex-direction:column}}
