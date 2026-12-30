@@ -38,10 +38,8 @@ export const artexApi = {
     setSessionToken(result.token);
     return result;
   },
-  logout: async () => {
-    try { await request<void>('/auth/logout', { method: 'POST' }); }
-    finally { setSessionToken(null); }
-  }
+  // ARTEX uses a stateless bearer session; logout clears the client token.
+  logout: () => { setSessionToken(null); }
 };
 
 // EventSource does not support custom Authorization headers. Use fetch streaming
